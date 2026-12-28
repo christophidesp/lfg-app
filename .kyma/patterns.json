@@ -1,7 +1,7 @@
 {
   "version": 2,
   "host": "lfg-app",
-  "asOf": "2026-12-28T11:55:32.498Z",
+  "asOf": "2026-12-28T11:59:26.715Z",
   "deciders": [],
   "layoutElements": [],
   "rawElements": {},
@@ -76,7 +76,7 @@
           },
           "values": {
             "lg": {
-              "status": "proposed",
+              "status": "approved",
               "example": "src/pages/EditProfile.jsx",
               "uses": 2,
               "evidence": {
@@ -86,7 +86,10 @@
                 "of": "Avatar",
                 "tier": "emerging",
                 "why": "In 2 files, 25% of the files using Avatar: fewer than 5 files"
-              }
+              },
+              "approvedBy": "the designer",
+              "approvedAt": "2026-12-28T11:58:56.312Z",
+              "source": "Kyma Studio (whole part)"
             },
             "sm": {
               "status": "approved",
@@ -180,7 +183,7 @@
       "capabilities": {},
       "props": {
         "GenderBreakdown.breakdown": {
-          "status": "proposed",
+          "status": "approved",
           "example": "src/pages/ClubDetail.jsx",
           "uses": 5,
           "evidence": {
@@ -190,7 +193,10 @@
             "of": "GenderBreakdown",
             "tier": "emerging",
             "why": "In 3 files, 100% of the files using GenderBreakdown: fewer than 5 files"
-          }
+          },
+          "approvedBy": "the designer",
+          "approvedAt": "2026-12-28T11:59:26.715Z",
+          "source": "Kyma Studio (whole part)"
         }
       },
       "compositions": [],
