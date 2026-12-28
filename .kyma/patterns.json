@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "host": "lfg-app",
+  "asOf": "2026-12-28T11:55:32.498Z",
+  "deciders": [],
+  "layoutElements": [],
+  "rawElements": {},
+  "tierRule": {
+    "establishedFiles": 5,
+    "establishedShare": 0.1,
+    "minAgeDays": 60,
+    "minAuthors": 2,
+    "minCommits": 50
+  },
+  "history": {
+    "commits": 34,
+    "authors": 1,
+    "judged": false
+  },
+  "parts": {
+    "Avatar": {
+      "elements": [
+        "Avatar"
+      ],
+      "capabilities": {},
+      "props": {
+        "Avatar.avatarUrl": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 17,
+          "evidence": {
+            "files": 8,
+            "uses": 17,
+            "share": 1,
+            "of": "Avatar",
+            "tier": "established",
+            "why": "In 8 files, 100% of the files using Avatar"
+          }
+        },
+        "Avatar.linked": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 16,
+          "evidence": {
+            "files": 8,
+            "uses": 16,
+            "share": 1,
+            "of": "Avatar",
+            "tier": "established",
+            "why": "In 8 files, 100% of the files using Avatar"
+          }
+        },
+        "Avatar.size": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 17,
+          "evidence": {
+            "files": 8,
+            "uses": 17,
+            "share": 1,
+            "of": "Avatar",
+            "tier": "established",
+            "why": "In 8 files, 100% of the files using Avatar"
+          },
+          "values": {
+            "lg": {
+              "status": "proposed",
+              "example": "src/pages/EditProfile.jsx",
+              "uses": 2,
+              "evidence": {
+                "files": 2,
+                "uses": 2,
+                "share": 0.25,
+                "of": "Avatar",
+                "tier": "emerging",
+                "why": "In 2 files, 25% of the files using Avatar: fewer than 5 files"
+              }
+            },
+            "sm": {
+              "status": "approved",
+              "auto": true,
+              "approvedBy": "Kyma",
+              "approvedAt": "2026-12-28T11:55:32.498Z",
+              "source": "established in code",
+              "example": "src/pages/BrowseWorkouts.jsx",
+              "uses": 15,
+              "evidence": {
+                "files": 6,
+                "uses": 15,
+                "share": 0.75,
+                "of": "Avatar",
+                "tier": "established",
+                "why": "In 6 files, 75% of the files using Avatar"
+              }
+            }
+          }
+        },
+        "Avatar.userId": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 16,
+          "evidence": {
+            "files": 7,
+            "uses": 16,
+            "share": 0.875,
+            "of": "Avatar",
+            "tier": "established",
+            "why": "In 7 files, 88% of the files using Avatar"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 8,
+        "uses": 17
+      },
+      "file": "Avatar.jsx"
+    },
+    "ConductModal": {
+      "elements": [
+        "ConductModal"
+      ],
+      "capabilities": {},
+      "props": {
+        "ConductModal.onAccepted": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/App.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 1,
+            "of": "ConductModal",
+            "tier": "one-off",
+            "why": "In 1 file, 100% of the files using ConductModal: a one-off"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 1,
+        "uses": 1
+      },
+      "file": "ConductModal.jsx"
+    },
+    "Footer": {
+      "elements": [
+        "Footer"
+      ],
+      "capabilities": {},
+      "props": {},
+      "compositions": [],
+      "evidence": {
+        "files": 1,
+        "uses": 1
+      },
+      "file": "Footer.jsx"
+    },
+    "GenderBreakdown": {
+      "elements": [
+        "GenderBreakdown"
+      ],
+      "capabilities": {},
+      "props": {
+        "GenderBreakdown.breakdown": {
+          "status": "proposed",
+          "example": "src/pages/ClubDetail.jsx",
+          "uses": 5,
+          "evidence": {
+            "files": 3,
+            "uses": 5,
+            "share": 1,
+            "of": "GenderBreakdown",
+            "tier": "emerging",
+            "why": "In 3 files, 100% of the files using GenderBreakdown: fewer than 5 files"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 3,
+        "uses": 5
+      },
+      "file": "GenderBreakdown.jsx"
+    },
+    "Navbar": {
+      "elements": [
+        "Navbar"
+      ],
+      "capabilities": {},
+      "props": {},
+      "compositions": [],
+      "evidence": {
+        "files": 1,
+        "uses": 1
+      },
+      "file": "Navbar.jsx"
+    },
+    "PlacesAutocomplete": {
+      "elements": [
+        "PlacesAutocomplete"
+      ],
+      "capabilities": {},
+      "props": {
+        "PlacesAutocomplete.telemetryName": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 6,
+          "evidence": {
+            "files": 6,
+            "uses": 6,
+            "share": 1,
+            "of": "PlacesAutocomplete",
+            "tier": "established",
+            "why": "In 6 files, 100% of the files using PlacesAutocomplete"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 6,
+        "uses": 6
+      },
+      "file": "PlacesAutocomplete.jsx"
+    },
+    "ReportButton": {
+      "elements": [
+        "ReportButton"
+      ],
+      "capabilities": {},
+      "props": {
+        "ReportButton.clubId": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/pages/ClubDetail.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 0.333,
+            "of": "ReportButton",
+            "tier": "one-off",
+            "why": "In 1 file, 33% of the files using ReportButton: a one-off"
+          }
+        },
+        "ReportButton.userId": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/pages/ProfilePage.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 0.333,
+            "of": "ReportButton",
+            "tier": "one-off",
+            "why": "In 1 file, 33% of the files using ReportButton: a one-off"
+          }
+        },
+        "ReportButton.workoutId": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/pages/WorkoutDetail.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 0.333,
+            "of": "ReportButton",
+            "tier": "one-off",
+            "why": "In 1 file, 33% of the files using ReportButton: a one-off"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 3,
+        "uses": 3
+      },
+      "file": "ReportButton.jsx"
+    },
+    "WorkoutCover": {
+      "elements": [
+        "WorkoutCover"
+      ],
+      "capabilities": {},
+      "props": {
+        "WorkoutCover.imageUrl": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 7,
+          "evidence": {
+            "files": 5,
+            "uses": 7,
+            "share": 1,
+            "of": "WorkoutCover",
+            "tier": "established",
+            "why": "In 5 files, 100% of the files using WorkoutCover"
+          }
+        },
+        "WorkoutCover.workoutType": {
+          "status": "approved",
+          "auto": true,
+          "approvedBy": "Kyma",
+          "approvedAt": "2026-12-28T11:55:32.498Z",
+          "source": "established in code",
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 7,
+          "evidence": {
+            "files": 5,
+            "uses": 7,
+            "share": 1,
+            "of": "WorkoutCover",
+            "tier": "established",
+            "why": "In 5 files, 100% of the files using WorkoutCover"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 5,
+        "uses": 7
+      },
+      "file": "WorkoutCover.jsx"
+    },
+    "WorkoutMap": {
+      "elements": [
+        "WorkoutMap"
+      ],
+      "capabilities": {},
+      "props": {
+        "WorkoutMap.userLocation": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 1,
+            "of": "WorkoutMap",
+            "tier": "one-off",
+            "why": "In 1 file, 100% of the files using WorkoutMap: a one-off"
+          }
+        },
+        "WorkoutMap.workouts": {
+          "status": "exception",
+          "auto": true,
+          "example": "src/pages/BrowseWorkouts.jsx",
+          "uses": 1,
+          "evidence": {
+            "files": 1,
+            "uses": 1,
+            "share": 1,
+            "of": "WorkoutMap",
+            "tier": "one-off",
+            "why": "In 1 file, 100% of the files using WorkoutMap: a one-off"
+          }
+        }
+      },
+      "compositions": [],
+      "evidence": {
+        "files": 1,
+        "uses": 1
+      },
+      "file": "WorkoutMap.jsx"
+    }
+  },
+  "layouts": {},
+  "componentsDir": "src/components"
+}
