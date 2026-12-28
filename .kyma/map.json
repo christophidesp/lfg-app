@@ -1,0 +1,6 @@
+{
+  "$description": "How Kyma's components translate into lfg-app. Drafted in Kyma Studio from kyma-guard-rehearsal's map; edit it by hand.",
+  "host": "lfg-app",
+  "repo": "https://github.com/christophidesp/lfg-app",
+  "components": {}
+}
