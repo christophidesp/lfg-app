@@ -18,8 +18,7 @@ Use the parts as they are. A change to what a part renders changes every page th
 
 Elements: `Avatar`.
 
-- **Props:** `Avatar.avatarUrl`, `Avatar.linked`, `Avatar.size` ("sm"), `Avatar.userId`.
-- **Not approved yet:** Avatar.size="lg". Ask the designer before using them in new UI.
+- **Props:** `Avatar.avatarUrl`, `Avatar.linked`, `Avatar.size` ("lg", "sm"), `Avatar.userId`.
 
 ### ConductModal
 
@@ -37,7 +36,7 @@ Elements: `Footer`.
 
 Elements: `GenderBreakdown`.
 
-- **Not approved yet:** GenderBreakdown.breakdown. Ask the designer before using them in new UI.
+- **Props:** `GenderBreakdown.breakdown`.
 
 ### Navbar
 
